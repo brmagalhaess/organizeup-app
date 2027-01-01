@@ -14,9 +14,9 @@
     "loja:android": "bash scripts/loja-android.sh"
   },
   "dependencies": {
-    "@better-auth/expo": "1.7.14",
-    "@react-native-community/datetimepicker": "9.2.1",
-    "better-auth": "1.7.14",
+    "@better-auth/expo": "1.7.32",
+    "@react-native-community/datetimepicker": "9.3.1",
+    "better-auth": "1.7.32",
     "expo": "~58.0.25",
     "expo-constants": "~58.0.16",
     "expo-linking": "~58.0.17",
@@ -29,12 +29,12 @@
     "expo-system-ui": "~58.0.7",
     "expo-web-browser": "~58.0.8",
     "react": "19.3.0",
-    "react-native": "0.88.1",
+    "react-native": "0.89.1",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.30.1"
   },
   "devDependencies": {
-    "@types/react": "~19.3.0",
+    "@types/react": "~19.3.4",
     "typescript": "~6.0.3"
   }
 }
